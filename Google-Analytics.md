@@ -15,6 +15,9 @@ Link to analytics:
 ```
 
 action: 
+
 event_category:
+
 event_label:
+
 value:
