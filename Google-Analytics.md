@@ -9,7 +9,7 @@ Link to analytics:
   this.$gtag.event("PWA install", {
             event_category: "home",
             event_label: "lead",
-            value: outcome,
+            value: 0,
           });
 
 ```
