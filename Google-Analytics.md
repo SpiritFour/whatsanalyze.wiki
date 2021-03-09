@@ -22,6 +22,6 @@ action: choose a string that is unique and describes the action the user is doin
 
 event_category: "home" the category under which all events should be grouped I would leave this as Home so all events are in the same "folder"
 
-event_label: you can add a specific label here e.g. "A" or "B" when we do an A/B test would currently also leave this as a lead.
+event_label: you can add a specific label to add additional information here e.g. "A" or "B" when we do an A/B test, e.g. or what kind of graph is downloaded
 
 value: a numeric value we give this event can be useful for optimizing marketing campaigns. E.g.selling a pdf is a high value aborting is a low value. 
