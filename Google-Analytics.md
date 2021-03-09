@@ -13,6 +13,10 @@ Link to analytics:
           });
 
 ```
+|   |   |   |   |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
 
 action: choose a string that is unique and describes the action the user is doing e.g. "PWA Install pressed"
 
