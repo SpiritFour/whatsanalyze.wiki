@@ -15,7 +15,7 @@ Link to analytics:
 ```
 | Description  | Event_Action  |  Value |   
 |---|---|---|
-|   |   |   |   
+| User presses PWA Install button  |PWA install Pressed   |  1 |   
 |   |   |   |   
 
 action: choose a string that is unique and describes the action the user is doing e.g. "PWA Install pressed"
