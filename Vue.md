@@ -1,0 +1,1 @@
+Html2Canvas and v-if don't like each other
