@@ -9,5 +9,13 @@ Related Repository:
 https://github.com/Pustur/whatsapp-chat-parser-website
 
 ***
+There is a little war between the PWA and the global meta tags:
+Normal order:
+https://nuxtjs.org/docs/2.x/features/meta-tags-seo/
+
+Side for checking meta tags:
+https://www.heymeta.com/
+
+***
 ### Next Entry
 
